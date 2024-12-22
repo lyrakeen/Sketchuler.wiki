@@ -3,9 +3,9 @@
  **Sketchuler** is a comprehensive desktop application for managing academic schedules. It allows users to efficiently assign classrooms, organize course timetables, and manage weekly schedules for students, instructors, and classrooms. Developed using Java and JavaFX, Sketchuler offers a user-friendly interface and SQLite integration for database management.
 ## INSTALLATION
 ### Prerequisites
-**Operating System:** Windows
+* **Operating System:** Windows
 
-**Java Runtime Environment (JRE):** Version 8 or higher [Download here](https://www.oracle.com/java/technologies/javase-jre8-downloads.html).
+* **Java Runtime Environment (JRE):** Version 8 or higher [Download here](https://www.oracle.com/java/technologies/javase-jre8-downloads.html).
 ### Windows Installation Guide
 1. Clone the repository or [download the latest release](https://github.com/lyrakeen/SE-302-Project/releases).
 2. Ensure all project dependencies are configured in your IDE.
